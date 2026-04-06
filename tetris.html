@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Tetris</title>
+    <!-- 共有のCSSファイルを読み込む -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Tetris</h1>
+        <div class="game-area">
+            <canvas id="tetris-canvas" width="300" height="600"></canvas>
+            <div id="message-overlay"></div>
+        </div>
+        <div class="game-info">
+            <p>High Score: <span id="high-score">0</span></p>
+            <p>Score: <span id="score">0</span></p>
+	        <p>Level: <span id="level">1</span></p>
+            <p class="controls">
+                Controls:<br>
+                ← →: Move, ↑: Rotate, ↓: Soft Drop, Space: Pause/Resume
+            </p>
+            <!-- メインページに戻るためのリンク -->
+            <a href="/" class="nav-button">メインページに戻る</a>
+            <button id="restart-button" class="nav-button">もう一度プレイ</button>
+        </div>
+    </div>
+    <!-- Tetris専用のJavaScriptを読み込む -->
+    <script src="/static/tetris_script.js"></script>
+</body>
+</html>

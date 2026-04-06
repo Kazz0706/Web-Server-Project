@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>メッセージ投稿フォーム</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>メッセージを投稿してください</h1>
+        
+        <!-- /submit へ POSTリクエストを送信するフォーム -->
+        <form action="/submit" method="POST">
+            <div>
+                <label for="username">名前:</label>
+                <input type="text" id="username" name="username" placeholder="例: 東工 太郎" required>
+            </div>
+            <div>
+                <label for="message">メッセージ:</label>
+                <textarea id="message" name="message" rows="4" placeholder="こんにちは！" required></textarea>
+            </div>
+            <div>
+                <button type="submit">メッセージを送信</button>
+            </div>
+        </form>
+
+        <!-- サーバーがJavaScriptファイルを正しく配信できるかテスト -->
+        <button id="color-button">色を変える！</button>
+
+        <!-- 共通のmain_script.jsを読み込む -->
+        <script src="/static/main_script.js"></script>
+
+        <hr>
+        <a href="/" class="nav-button">ホームに戻る</a>
+    </div>
+</body>
+</html>

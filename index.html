@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Server Project - Home</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>多機能Webサーバー プロジェクト</h1>
+        <p>ようこそ！以下のリンクから各機能をお試しください。</p>
+        
+        <nav class="main-nav">
+            <a href="/form.html" class="nav-button">メッセージ投稿フォーム</a>
+            <a href="/gallery.html" class="nav-button">画像ギャラリー</a>
+            <a href="/tetris.html" class="nav-button">テトリスをプレイ！</a>
+        </nav>
+
+        <hr>
+        
+        <h3>サイト共通機能</h3>
+        <p>下のボタンを押すと、ページの背景色がランダムに変わります。</p>
+        <button id="color-button">色を変える！</button>
+    </div>
+
+    <!-- サイト共通のJavaScriptを読み込む -->
+    <script src="/static/main_script.js"></script>
+</body>
+</html>

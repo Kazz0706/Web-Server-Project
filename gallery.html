@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>画像ギャラリー</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>画像ギャラリー</h1>
+        <p>サーバーから配信された画像ファイルです。</p>
+        
+        <div class="gallery-grid">
+            <figure>
+                <h3>すずかけ台駅のプラットフォームの写真(JPG):</h3>
+                <img src="/static/image.jpg" alt="テスト画像1(JPG)" width="400">
+                <figcaption>image.jpg (JPEG形式)</figcaption>
+            </figure>
+            <figure>
+                <!-- 新しい画像ファイル (例: image2.png) をstaticフォルダに追加してください -->
+                <h3>大阪万博のオーストラリア館の写真(PNG):</h3>
+                <img src="/static/Australia.png" alt="テスト画像2(PNG)" width="400">
+                <figcaption>image2.png (PNG形式)</figcaption>
+            </figure>
+            <!-- さらに画像を追加可能 -->
+        </div>
+
+        <hr>
+        <a href="/" class="nav-button">ホームに戻る</a>
+    </div>
+</body>
+</html>
